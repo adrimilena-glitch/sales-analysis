@@ -89,6 +89,22 @@ class SalesAnalyzer:
     def get_errors(self):
         return self.errors
 
+    def add_record(self, date, product, quantity, price):
+        """Crea un SalesRecord nuevo y lo agrega a la lista."""
+        record = SalesRecord(date, product, quantity, price)
+        self.records.append(record)
+        return record
+
+    def delete_record(self, index):
+        """Elimina un record por su posicion (0 = primero). Lanza IndexError si no existe."""
+        if 0 <= index < len(self.records):
+            return self.records.pop(index)
+        raise IndexError(f"No existe una venta con el numero {index + 1}")
+
+    def list_records(self):
+        """Devuelve la lista actual de records (para mostrarlos numerados en el menu)."""
+        return self.records
+
     def generate_report(self):
         """Imprime en consola un reporte legible de las ventas."""
         print("=== Reporte de Ventas ===")

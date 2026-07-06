@@ -1,10 +1,9 @@
-# Sales Analysis (version con clases)
+# Sales Analysis
 
-Proyecto basado en la seccion de Clases (OOP) del curso "Python for AI"
-de Datalumina. Toma el proyecto de analisis de ventas del curso (hecho
-con funciones) y lo reescribe usando clases, herencia y manejo de errores.
+Proyecto esta basado en la seccion de Clases del curso "Python for AI"
+de Datalumina. Toma el proyecto de analisis de ventas del curso y lo reescribe usando clases, herencia y manejo de errores.
 
-## Estructura
+# Estructura
 
 ```
 sales-analysis/
@@ -16,20 +15,19 @@ sales-analysis/
 └── output/                 # se crea sola al ejecutar (JSON, CSV, Excel)
 ```
 
-## Como ejecutarlo en VS Code
+# Como ejecutarlo en VS Code
 
-1. Abre esta carpeta en VS Code: `File > Open Folder`
-2. Abre una terminal (`` Ctrl+` ``) y crea un entorno virtual:
+1. Abrir esta carpeta en VS Code: `File > Open Folder`
+
+2. Abre una terminal (`Ctrl+`) y crea un entorno virtual:
    - Windows: `python -m venv .venv` luego `.venv\Scripts\activate`
    - Mac/Linux: `python3 -m venv .venv` luego `source .venv/bin/activate`
+
 3. Instala las dependencias:
-   ```
    pip install -r requirements.txt
-   ```
+
 4. Ejecuta el programa:
-   ```
    python main.py
-   ```
 
 ## Que hace
 
